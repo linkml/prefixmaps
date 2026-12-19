@@ -249,3 +249,28 @@ class TextPrefixMaps(unittest.TestCase):
         }
         self.assertIn("https://icd.codes/icd10cm/", aliases)
         self.assertIn("http://purl.bioontology.org/ontology/ICD10CM/", aliases)
+
+    def test_curated_mmrrc_prefix(self):
+        """MMRRC is curated in linked_data to point at the MMRRC catalog.
+
+        identifiers.org's mmrrc namespace only accepts digits, so IDs that carry the
+        distribution-centre suffix (e.g. MMRRC:042996-MU) don't resolve there.
+        """
+        canonical = "https://www.mmrrc.org/catalog/sds.php?mmrrc_id="
+        for name in ["linked_data", "merged", "merged.monarch", "merged.oak"]:
+            with self.subTest(context=name):
+                ctxt = load_context(name)
+                self.assertEqual(canonical, ctxt.as_dict()["MMRRC"])
+                self.assertEqual("MMRRC", ctxt.as_inverted_dict()[canonical])
+        # the identifiers.org namespace stays as an alias, so existing URIs still compress
+        aliases = {
+            pe.namespace
+            for pe in self.dyn_merged_context.prefix_expansions
+            if pe.prefix == "MMRRC" and pe.status == StatusType.prefix_alias
+        }
+        self.assertIn("http://identifiers.org/mmrrc/", aliases)
+        converter = prefixmaps.load_converter("merged")
+        self.assertEqual(
+            "MMRRC:042996-MU",
+            converter.compress("http://identifiers.org/mmrrc/042996-MU"),
+        )

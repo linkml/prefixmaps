@@ -36,3 +36,7 @@ prefixes:
   # Bioregistry's URI format for ICD-10-CM. Its icd.codes provider, which older bioregistry
   # releases made canonical, has been dead since 2025-07 and is marked "gone" upstream.
   ICD10CM: https://www.icd10data.com/search?s=
+  # identifiers.org's mmrrc namespace (bioregistry's canonical via miriam.legacy) only
+  # accepts digits, but MMRRC IDs carry a distribution-centre suffix (e.g. 042996-MU),
+  # so those URIs 404. The MMRRC catalog resolves both forms.
+  MMRRC: https://www.mmrrc.org/catalog/sds.php?mmrrc_id=
