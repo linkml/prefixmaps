@@ -27,6 +27,8 @@ jobs:
 
   test:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
     strategy:
       matrix:
         python-version: [ "3.12", "3.11", "3.10" ]
@@ -81,8 +83,11 @@ jobs:
       #              coverage report   
       #----------------------------------------------
       - name: Generate coverage results
+        env:
+          # authenticates the w3id ETL's GitHub API call; the anonymous limit is shared per runner IP
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          poetry run coverage run -m pytest
+          poetry run coverage run -m pytest -rs
           poetry run coverage xml
           poetry run coverage report -m
 
