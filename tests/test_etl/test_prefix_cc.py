@@ -4,6 +4,8 @@ import unittest
 from pathlib import Path
 from unittest import mock
 
+import pytest
+
 from prefixmaps.datamodel.context import Context, StatusType
 from prefixmaps.ingest.etl_runner import CONTEXTS, echo_changes, run_etl
 from prefixmaps.ingest.ingest_jsonld import (
@@ -14,6 +16,7 @@ from prefixmaps.ingest.ingest_jsonld import (
 )
 from prefixmaps.io.parser import context_from_file, load_context
 from tests import INPUT_DIR
+from tests.network import skip_on_fetch_failure
 
 EXPECTED = [
     ("owl", "http://www.w3.org/2002/07/owl#"),
@@ -22,8 +25,10 @@ EXPECTED = [
 
 
 class TextETLForPrefixCC(unittest.TestCase):
+    @pytest.mark.network
     def test_prefix_cc(self):
-        ctxt = from_prefixcc()
+        with skip_on_fetch_failure():
+            ctxt = from_prefixcc()
         for pe in ctxt.prefix_expansions:
             print(pe)
         pm = ctxt.as_dict()
