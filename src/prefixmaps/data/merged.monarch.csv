@@ -9374,7 +9374,8 @@ merged.monarch,MMP.REF,https://identifiers.org/mmp.ref/,prefix_alias,bioregistry
 merged.monarch,MMP.REF,https://identifiers.org/mmp.ref:,prefix_alias,bioregistry
 merged.monarch,MMP.REF,https://mmp.sfb.uit.no/databases/marref/#/records/,prefix_alias,bioregistry
 merged.monarch,MMP.REF,https://n2t.net/mmp.ref:,prefix_alias,bioregistry
-merged.monarch,MMRRC,http://identifiers.org/mmrrc/,canonical,bioregistry
+merged.monarch,MMRRC,https://www.mmrrc.org/catalog/sds.php?mmrrc_id=,canonical,linkml
+merged.monarch,MMRRC,http://identifiers.org/mmrrc/,prefix_alias,bioregistry
 merged.monarch,MMRRC,http://bioregistry.io/mmrrc:,prefix_alias,bioregistry
 merged.monarch,MMRRC,http://identifiers.org/mmrrc:,prefix_alias,bioregistry
 merged.monarch,MMRRC,http://n2t.net/mmrrc:,prefix_alias,bioregistry
@@ -9387,7 +9388,6 @@ merged.monarch,MMRRC,https://identifiers.org/mmrrc:,prefix_alias,bioregistry
 merged.monarch,MMRRC,https://n2t.net/mmrrc:,prefix_alias,bioregistry
 merged.monarch,MMRRC,https://scicrunch.org/resolver/RRID:MMRRC_,prefix_alias,bioregistry
 merged.monarch,MMRRC,https://www.mmrrc.org/catalog/getSDS.php?mmrrc_id=,prefix_alias,bioregistry
-merged.monarch,MMRRC,https://www.mmrrc.org/catalog/sds.php?mmrrc_id=,prefix_alias,bioregistry
 merged.monarch,mmt,http://linkedmultimedia.org/sparql-mm/functions/temporal#,canonical,prefixcc
 merged.monarch,MmusDv,http://purl.obolibrary.org/obo/MmusDv_,canonical,obo
 merged.monarch,MmusDv,http://bioregistry.io/MmusDv:,prefix_alias,bioregistry

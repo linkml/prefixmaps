@@ -9374,7 +9374,8 @@ merged.oak,MMP.REF,https://identifiers.org/mmp.ref/,prefix_alias,bioregistry
 merged.oak,MMP.REF,https://identifiers.org/mmp.ref:,prefix_alias,bioregistry
 merged.oak,MMP.REF,https://mmp.sfb.uit.no/databases/marref/#/records/,prefix_alias,bioregistry
 merged.oak,MMP.REF,https://n2t.net/mmp.ref:,prefix_alias,bioregistry
-merged.oak,MMRRC,http://identifiers.org/mmrrc/,canonical,bioregistry
+merged.oak,MMRRC,https://www.mmrrc.org/catalog/sds.php?mmrrc_id=,canonical,linkml
+merged.oak,MMRRC,http://identifiers.org/mmrrc/,prefix_alias,bioregistry
 merged.oak,MMRRC,http://bioregistry.io/mmrrc:,prefix_alias,bioregistry
 merged.oak,MMRRC,http://identifiers.org/mmrrc:,prefix_alias,bioregistry
 merged.oak,MMRRC,http://n2t.net/mmrrc:,prefix_alias,bioregistry
@@ -9387,7 +9388,6 @@ merged.oak,MMRRC,https://identifiers.org/mmrrc:,prefix_alias,bioregistry
 merged.oak,MMRRC,https://n2t.net/mmrrc:,prefix_alias,bioregistry
 merged.oak,MMRRC,https://scicrunch.org/resolver/RRID:MMRRC_,prefix_alias,bioregistry
 merged.oak,MMRRC,https://www.mmrrc.org/catalog/getSDS.php?mmrrc_id=,prefix_alias,bioregistry
-merged.oak,MMRRC,https://www.mmrrc.org/catalog/sds.php?mmrrc_id=,prefix_alias,bioregistry
 merged.oak,mmt,http://linkedmultimedia.org/sparql-mm/functions/temporal#,canonical,prefixcc
 merged.oak,MmusDv,http://purl.obolibrary.org/obo/MmusDv_,canonical,obo
 merged.oak,MmusDv,http://bioregistry.io/MmusDv:,prefix_alias,bioregistry
